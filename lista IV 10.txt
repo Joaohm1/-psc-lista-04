@@ -1,0 +1,29 @@
+
+
+import java.util.Scanner;
+
+public class Diagnostico {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+       
+       System.out.print("Digite o 1º numero :");
+       double n1 = scanner.nextDouble();
+       
+       System.out.print("Digite o 2º numero :");
+       double n2 = scanner.nextDouble();
+       
+       if(n1 < n2){
+           for(double i = n1 + 1;i < n2; i++){
+               System.out.print(" "+ i);
+           }
+           
+       }else if (n1 > n2){
+           for(double i = n2 + 1  ; i < n1; i++){
+               System.out.print(" "+ i);
+           }
+       }else{
+           System.out.println("Numeros iguais");
+       }
+           
+       }
+       }

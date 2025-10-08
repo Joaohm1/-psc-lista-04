@@ -1,0 +1,33 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        // Populações iniciais
+        System.out.println("Digite quantos habitantes há no pais A - ");
+        double habitantesPaisA = scanner.nextDouble();
+         System.out.println("Digite quantos habitantes há no pais B - ");
+        double habitantesPaisB = scanner.nextDouble();
+
+        // Taxas anuais (frações)
+        System.out.println("Fale agora a taxa do pais A, Siga da logica 3% = 0.003");
+        double taxaPaisA = scanner.nextDouble();
+        System.out.println("Fale agora a taxa do pais B, Siga da logica 3% = 0.003");
+        double taxaPaisB = scanner.nextDouble();
+
+        // Variáveis auxiliares
+        int anos = 0;
+
+        // Loop até que país A ultrapasse país B
+        do {
+            habitantesPaisA += habitantesPaisA * taxaPaisA;
+            habitantesPaisB += habitantesPaisB * taxaPaisB;
+            anos++;
+        } while (habitantesPaisA < habitantesPaisB);
+
+        System.out.println("O país A ultrapassa o país B em " + anos + " anos.");
+        System.out.println("População final do país A: " + habitantesPaisA);
+        System.out.println("População final do país B: " + habitantesPaisB);
+    }
+}

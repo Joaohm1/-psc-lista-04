@@ -1,0 +1,88 @@
+import java.util.Scanner;
+
+public class Main
+{
+	public static void main(String[] args) {
+		
+		Scanner scanner = new Scanner(System.in);
+        
+        //NOME:
+        
+        String nome;
+		
+		do{
+		    System.out.println("Digite seu nome :");
+		    nome = scanner.nextLine();
+		    
+		    
+		    if(nome.length() < 3){
+		        System.out.println("Nome invalido.");
+		    } // O length(),serve para contar quantos caracteres tem no String.
+		    
+		    
+		}while(nome.length() < 3);
+		
+		//IDADE:
+		
+		double numeroIdade;
+		
+		do{
+		    System.out.println("Digite um numero de 0 a 150");
+		     numeroIdade = scanner.nextDouble();
+		    
+		    
+		    if(numeroIdade > 150 || numeroIdade < 0 ){
+		        System.out.println("Numero invalido.");
+		    }
+		}while(numeroIdade > 150 || numeroIdade < 0 );
+		
+		//Salaraio
+		
+		double salario;
+		
+		do{
+		    System.out.println("Qual seu salario?");
+		    salario = scanner.nextDouble();
+		    
+		    if(salario < 0){
+		        System.out.println("Salario invalido.");
+		    }
+		}while(salario < 0);
+		
+		//SEXO:
+		
+		String sexo;
+		
+		do{
+		System.out.println("Seu sexo é feminino (f) ou masculino (m)?");
+		sexo = scanner.nextLine();
+		
+		if(!sexo.equals("f") && !sexo.equals("m")){
+		    System.out.println("Sexo invalido.");
+		}
+	}while(!sexo.equals("f") && !sexo.equals("m"));
+	
+	//ESTADO CIVIL:
+	
+	String estadoCivil;
+	do{
+	    System.out.println("Qual seu estado civil: 's', 'c', 'v', 'd'");
+	    estadoCivil = scanner.nextLine();
+	    
+	    if(!estadoCivil.equals("s") && !estadoCivil.equals("c") && !estadoCivil.equals("v") && !estadoCivil.equals("d")){
+	        System.out.println("Invalido, digite somente se é : s , c , v , d .");
+	    }
+	    
+	}while(!estadoCivil.equals("s") && !estadoCivil.equals("c") && !estadoCivil.equals("v") && !estadoCivil.equals("d"));
+	
+	
+	//DADOS COMPLETO:
+	System.out.println("\nSeu nome é " + nome);
+	System.out.println("Sua idade é " + numeroIdade);
+	System.out.println("Seu salario é " + salario );
+	System.out.println("Seu sexo é " + sexo);
+	System.out.println("Seu estado civil é " +estadoCivil );
+	
+	scanner.close();
+}
+}
